@@ -15,7 +15,6 @@ I'm a <b>vibe coder</b> — I build things by experimenting, learning as I go, a
 Feel free to clone/fork my projects, raise issues, or submit PRs if you think something could be better.<br>
 Ask me anything <a href="https://github.com/khaled8-10/khaled8-10/issues/new"><b>here</b></a>.
 
-<i>Happy Coding!</i> 😊
 
 </div>
 
@@ -28,12 +27,6 @@ Ask me anything <a href="https://github.com/khaled8-10/khaled8-10/issues/new"><b
 
 </br>
 </br>
-<i>Random dev joke for you! (create your own by clicking here ↓)</i><br>
-<a href="https://readme-jokes.vercel.app"><img align="center" src="https://readme-jokes.vercel.app/api?bgColor=%23073b4c&textColor=%2306d6a0&aColor=%2306d6a0&borderColor=%2306d6a0" alt="README Jokes"></a>
-
----
-
-<i>Find me around the web:</i><br>
 
 <a href="https://github.com/khaled8-10" target="_blank"><img src="https://img.shields.io/badge/GitHub-%23181717.svg?&style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
 <!-- Add more badges below by replacing YOUR_LINK, e.g. LinkedIn: -->
