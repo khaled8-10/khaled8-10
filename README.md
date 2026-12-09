@@ -4,7 +4,7 @@
 
 <div align="center" width="50">
 
-<img src="https://i.imgur.com/dTYwdG1.gif" alt="Welcome!" width="300"/>
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=28&duration=3000&pause=1500&color=39FF14&background=000000&center=true&vCenter=true&multiline=true&repeat=false&width=450&height=110&lines=Welcome+to;Khaled%27s+Github%E2%96%88" alt="Welcome to Khaled's Github" width="300"/>
 
 </div>
 
